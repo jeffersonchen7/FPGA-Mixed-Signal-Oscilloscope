@@ -1,7 +1,7 @@
 quit -sim
 vlib work
 vlog ../*.v
-vlog ../partner/*.v
+vlog ../logic_analyzer/*.v
 vlog *.v
 vsim work.tb_la_board -Lf 220model -Lf altera_mf_ver -Lf verilog
 configure wave -signalnamewidth 1

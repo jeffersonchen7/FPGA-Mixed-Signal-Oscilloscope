@@ -971,8 +971,8 @@ set_global_assignment -name VERILOG_FILE bin2bcd.v
 set_global_assignment -name VERILOG_FILE vga_sync.v
 set_global_assignment -name VERILOG_FILE analog_trace.v
 set_global_assignment -name VERILOG_FILE hex7seg.v
-set_global_assignment -name VERILOG_FILE partner/logic_analyzer.v
-set_global_assignment -name VERILOG_FILE partner/vga_display.v
+set_global_assignment -name VERILOG_FILE logic_analyzer/logic_analyzer.v
+set_global_assignment -name VERILOG_FILE logic_analyzer/vga_display.v
 set_global_assignment -name VERILOG_FILE la_board.v
 set_global_assignment -name VERILOG_FILE cursor_ctl.v
 

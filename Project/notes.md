@@ -78,7 +78,7 @@ Khalil's week-10 column: analog level/slope trigger, analog controls (trigger le
 My scope gets numbered axes and an on-screen trigger position, and runs next to the partner's logic analyzer on one board and one VGA screen. Calibration was removed. Compiled: `output_files/analyzer.sof`, timing met (about 6.7 ns slack), 2 % of the logic.
 
 - **Mine:** `scope_final.v` (my final top level; also builds on its own as `scope_final.qpf`, with exactly the M2 switches), `axes.v` (grid, axis lines, voltage and time numbers, the `T x.xxxV` tag on the trigger line), `font_rom.v`. Everything else is the M1/M2 files, unchanged. `measure.v` (MAX/MIN/AVG readouts) is built and tested (`do tb_measure.do`) but not on screen.
-- **Partner's:** `partner/logic_analyzer.v` and `partner/vga_display.v`, exactly as sent. Their test: `do tb_logic_analyzer.do` (prints ALL TESTS PASSED).
+- **Partner's:** `logic_analyzer/logic_analyzer.v` and `logic_analyzer/vga_display.v`, exactly as sent. Their test: `do tb_logic_analyzer.do` (prints ALL TESTS PASSED).
 - **Joining the two:** only `analyzer.v`. My `vga_timing` module was renamed `vga_sync` because the partner's file has its own `vga_timing`.
 - **ModelSim:** M1/M2 tests as before, `do tb_measure.do`, `do tb_logic_analyzer.do`, and `do tb_frame.do` (draws two whole frames of the integrated build to `g_main.ppm` / `g_probe.ppm`).
 
