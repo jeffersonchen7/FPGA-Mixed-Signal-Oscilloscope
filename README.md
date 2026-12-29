@@ -1,6 +1,6 @@
 # FPGA Mixed-Signal Oscilloscope
 
-We made an 8-channel logic analyzer and an oscilloscope running on one FPGA. I designed the logic analyzer, and my partner Khalil Chaghouri designed the oscilloscope which we combined.
+We made an 8-channel logic analyzer and an oscilloscope running on one FPGA. I designed the logic analyzer, and my partner Khalil Chaghouri designed the oscilloscope which we combined into the product you see below.
 
 <p align="center">
   <img src="docs/scope-screen.jpg" width="43%" alt="Logic analyzer and oscilloscope traces on the VGA monitor">
@@ -21,7 +21,7 @@ We made an 8-channel logic analyzer and an oscilloscope running on one FPGA. I d
 
 ## How the logic analyzer works
 
-1. **Synchronize:** each input goes through two flip-flops for metastability.
+1. **Synchronize:** each input goes through two flip-flops to prevent metastability.
 2. **Trigger:** compares each sample to the last one to catch a rising edge on channel 0. I also built a pattern trigger, which works in simulation but isn't wired to the board's switches as of yet.
 3. **Capture:** a 4-state FSM waits for the trigger, then fills an 8K × 8 dual-port RAM.
 4. **Draw:** the VGA side reads that RAM and draws all 8 channels. It also draws a time axis that changes depending on pan/zoom, and cursor that displays the 8 channels in hex on the DE1-SoC.
